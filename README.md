@@ -1,4 +1,4 @@
-# Sadge Template
+# Clients CRM
 
 ## Introduction
 
@@ -53,3 +53,7 @@ pnpm dev
 ##### You can toggle between the client status, which can be either `Active` or `Inactive` by `clicking` on his status in the table.
 
 ##### You can filter the clients by their status, or by their creation date.
+
+---
+
+Built by [Mohamed Gado](https://www.mohamedgado.com).
